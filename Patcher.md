@@ -20,3 +20,4 @@ options = {
 
 patcher = Patcher(options)
 ```
+The Patcher class by default creates its own instance of [Module](https://github.com/reckoner165/soundmodular/wiki/Module).
