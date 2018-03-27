@@ -1,10 +1,10 @@
 Following are the currently available functions in Module.
-- osc_tone()
-- wnoise()
-- clip()
-- sinusoid_fm()
-- filterbank_22k()
-- mix()
+- [[osc_tone()|https://github.com/reckoner165/soundmodular/wiki/Functions#osc_tone]]
+- [[wnoise()|https://github.com/reckoner165/soundmodular/wiki/Functions#wnoise]]
+- [[clip()|https://github.com/reckoner165/soundmodular/wiki/Functions#clip]]
+- [[sinusoid_fm()|https://github.com/reckoner165/soundmodular/wiki/Functions#sinusoid_fm]]
+- [[filterbank_22k()|https://github.com/reckoner165/soundmodular/wiki/Functions#filterbank_22k]]
+- [[mix()|https://github.com/reckoner165/soundmodular/wiki/Functions#mix]]
 
 ***
 
