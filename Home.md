@@ -4,8 +4,11 @@ soundmodular is a library of functions designed to perform real-time signal proc
 Each function takes inputs and outputs in a similar fashion, hence allowing them to
 be aggregated into a signal chain to imitate modular synthesis.
 
+soundmodular is put together as two classes:
+- [Patcher](https://github.com/reckoner165/soundmodular/wiki/Patcher)
+- [Module](https://github.com/reckoner165/soundmodular/wiki/Module)
 
-## How To
+### Example
 
 Create a python file and paste this code. Ensure dependencies are available and installed. It should output a sequence of sounds upon running.
 
