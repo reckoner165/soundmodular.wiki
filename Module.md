@@ -9,3 +9,4 @@ Usage:
 sampling_rate = 11000
 module = Module(sampling_rate)
 ```
+The Module class contains a number of [functions](https://github.com/reckoner165/soundmodular/wiki/Functions) that can be patched together to create a signal flow. 
